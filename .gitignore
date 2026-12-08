@@ -1,0 +1,33 @@
+# Secrets & local environment variables (DO NOT ignore .env.example)
+.env
+.env.*
+!.env.example
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing, linting & type-checking caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Packaging & build artifacts
+dist/
+build/
+*.egg-info/
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
